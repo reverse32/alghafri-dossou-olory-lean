@@ -1,0 +1,6 @@
+name = "ChainConjecture"
+version = "0.1.0"
+defaultTargets = ["ChainConjecture"]
+
+[[lean_lib]]
+name = "ChainConjecture"
